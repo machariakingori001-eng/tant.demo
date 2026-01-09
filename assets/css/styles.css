@@ -96,6 +96,9 @@ body { font-family: 'Manrope', sans-serif; background: var(--bg-0); color: var(-
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23ffffff' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e") !important;
   color: #FFFFFF !important;
   background-color: #0E1B2E !important;
+  background-repeat: no-repeat !important;
+  background-position: right 0.75rem center !important;
+  background-size: 16px 12px !important;
 }
 
 .desktop-nav { position: fixed; top: 55px; left: 0; right: 0; background: var(--surface-primary); backdrop-filter: blur(var(--glass-blur-lg)); box-shadow: var(--shadow); z-index: 1060; height: var(--desktop-nav-height); border-bottom: 1px solid var(--border); }
