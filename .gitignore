@@ -1,0 +1,17 @@
+# Replit
+.local/
+.replit
+replit.md
+
+# Editor
+.vscode/
+
+# Archives
+*.zip
+
+# OS junk
+.DS_Store
+
+# Temporary uploads / screenshots
+attached_assets/
+
