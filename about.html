@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - TANT ARTS | Creative Agency Nairobi</title>
+    <meta name="description" content="TANT ARTS is a creative agency in Nairobi specializing in photography, videography, and brand strategy for online growth.">
+    <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script>
+        (function() {
+            const theme = localStorage.getItem('theme') || 'light';
+            document.documentElement.setAttribute('data-theme', theme);
+        })();
+    </script>
+</head>
+<body>
+    <header class="social-header">
+        <div class="container social-header-content">
+            <div class="social-links">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                <a href="#" aria-label="X"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+            <div class="contact-info">
+                <span><i class="fas fa-phone"></i> +254 792 564 712</span>
+            </div>
+        </div>
+    </header>
+
+    <nav class="desktop-nav" aria-label="Main Navigation">
+        <div class="container">
+            <div class="desktop-nav-content">
+                <a href="index.html" class="desktop-logo">
+                    <img src="assets/images/logo.jpg" alt="TANT ARTS Logo">
+                    <div class="logo-text">
+                        <span class="logo-title">TANT ARTS</span>
+                        <span class="logo-subtitle">Online Visibility</span>
+                    </div>
+                </a>
+                <ul class="desktop-nav-menu">
+                    <li><a href="index.html" class="desktop-nav-link">Home</a></li>
+                    <li><a href="about.html" class="desktop-nav-link active">About Us</a></li>
+                    <li><a href="portfolio.html" class="desktop-nav-link">Portfolio</a></li>
+                    <li><a href="contact.html" class="desktop-nav-link">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-3">
+                    <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+                        <i class="fas fa-moon"></i>
+                        <i class="fas fa-sun"></i>
+                    </button>
+                    <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Open mobile menu">
+                        <div class="hamburger-icon">
+                            <span class="hamburger-line"></span>
+                            <span class="hamburger-line"></span>
+                            <span class="hamburger-line"></span>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-menu-list">
+            <li><a href="index.html" class="mobile-menu-link">Home</a></li>
+            <li><a href="about.html" class="mobile-menu-link active">About Us</a></li>
+            <li><a href="portfolio.html" class="mobile-menu-link">Portfolio</a></li>
+            <li><a href="contact.html" class="mobile-menu-link">Contact</a></li>
+        </ul>
+    </div>
+
+    <main class="main-content">
+        <section class="page-hero">
+            <div class="container text-center">
+                <h1 class="page-title">Our <span style="color:var(--accent);">Story</span></h1>
+                <p class="page-subtitle">We are a team of creators dedicated to helping brands build meaningful visibility through high-quality visual content.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="row g-4 align-items-center">
+                    <div class="col-lg-6">
+                        <h2 class="mb-4">Who We Are</h2>
+                        <p>TANT ARTS is a Nairobi-based creative agency specializing in online marketing and branding through strategic visual content. We combine marketing strategy with professional photography and videography.</p>
+                        <p>Our mission is to deliver content that doesn't just look good but drives measurable business results for our clients.</p>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="card-dark">
+                            <h3>Our Values</h3>
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><i class="fas fa-check text-warning me-2"></i> Quality Craftsmanship</li>
+                                <li class="mb-2"><i class="fas fa-check text-warning me-2"></i> Strategic Thinking</li>
+                                <li class="mb-2"><i class="fas fa-check text-warning me-2"></i> Client-Focused Execution</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="text-center text-muted mb-0">&copy; <span id="currentYear"></span> TANT ARTS. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js" defer></script>
+</body>
+</html>

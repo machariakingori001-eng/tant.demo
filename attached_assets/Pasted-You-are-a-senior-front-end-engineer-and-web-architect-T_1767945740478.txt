@@ -1,0 +1,115 @@
+You are a senior front-end engineer and web architect.
+
+TASK:
+Completely audit, refactor, and improve this static website while preserving its existing content and visual identity. Apply modern best practices, fix all architectural issues, and ensure the site is clean, scalable, accessible, and performant.
+
+You MUST carefully read all existing files before making changes.
+
+––––––––––––––––––––
+CRITICAL REQUIREMENTS
+––––––––––––––––––––
+
+1. PROJECT STRUCTURE
+Refactor the project into a clean, maintainable structure:
+
+/assets
+  /css
+    styles.css
+  /js
+    main.js
+  /images
+    logo.jpg
+index.html
+about.html
+portfolio.html
+contact.html
+
+• Remove ALL inline CSS and inline JavaScript  
+• Use shared external CSS and JS files  
+• Ensure navigation and footer markup are consistent across all pages  
+
+––––––––––––––––––––
+2. LIGHT / DARK MODE (VERY IMPORTANT)
+––––––––––––––––––––
+
+The current theme toggle is broken and must be FIXED properly.
+
+REQUIREMENTS:
+• The website MUST load in **LIGHT MODE by default**
+• Dark mode activates ONLY when the user explicitly toggles it
+• Theme switching must happen instantly on click
+• Theme choice must persist using localStorage
+• No flickering, no incorrect initial state, no broken toggles
+• The toggle must work on all pages consistently
+
+IMPLEMENTATION RULES:
+• Use a `data-theme="light"` / `data-theme="dark"` attribute on `<html>`
+• Light mode must be the fallback if no preference is stored
+• JavaScript must:
+  - Check localStorage on load
+  - Apply the correct theme BEFORE rendering
+  - Update localStorage on toggle
+• CSS must define clear variables for both themes using `:root` and `[data-theme="dark"]`
+
+––––––––––––––––––––
+3. ACCESSIBILITY (WCAG-FRIENDLY)
+––––––––––––––––––––
+
+• Use semantic HTML (`header`, `nav`, `main`, `section`, `footer`)
+• Add `aria-label` to navigation
+• Ensure proper focus states for keyboard navigation
+• Ensure color contrast meets accessibility standards
+• All images must have meaningful `alt` attributes
+
+––––––––––––––––––––
+4. PERFORMANCE & BEST PRACTICES
+––––––––––––––––––––
+
+• Use `defer` for JavaScript loading
+• Avoid global JS pollution (wrap code in functions or modules)
+• Optimize and correctly size images
+• Remove redundant or unused CSS and JS
+• Ensure fast first paint and smooth interactions
+
+––––––––––––––––––––
+5. SEO IMPROVEMENTS
+––––––––––––––––––––
+
+• Add a unique `<meta name="description">` for each page
+• Improve `<title>` tags to be descriptive and consistent
+• Ensure only ONE `<h1>` per page
+• Add proper language declaration (`<html lang="en">`)
+
+––––––––––––––––––––
+6. RESPONSIVE DESIGN
+––––––––––––––––––––
+
+• Ensure the site works perfectly on mobile, tablet, and desktop
+• Use flexible units (`rem`, `%`, `vw/vh`)
+• Avoid fixed widths unless necessary
+• Navigation must remain usable on small screens
+
+––––––––––––––––––––
+7. CONTACT FORM IMPROVEMENTS
+––––––––––––––––––––
+
+• Add proper HTML validation (`required`, correct input types)
+• Improve UX and accessibility of form inputs
+• Do NOT invent backend logic unless instructed
+• Ensure form works gracefully even without JavaScript
+
+––––––––––––––––––––
+OUTPUT REQUIREMENTS
+––––––––––––––––––––
+
+• Provide the FULL updated contents of every changed file
+• Ensure code is clean, commented, and production-ready
+• Do NOT remove existing content unless it is clearly broken
+• Do NOT introduce frameworks (React, Vue, etc.)
+• Do NOT change branding or tone
+
+Think step-by-step.
+Apply real fixes — not cosmetic patches.
+Ensure the theme toggle is flawless and defaults to light mode.
+
+DELIVER A FINAL, WORKING, PROFESSIONAL WEBSITE.
