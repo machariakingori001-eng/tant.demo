@@ -312,7 +312,8 @@ body { font-family: 'Manrope', sans-serif; background: var(--bg-0); color: var(-
 /* Footer */
 .footer { background: var(--surface-primary); color: var(--text-0); padding: 80px 0 40px; border-top: 1px solid var(--border); }
 .footer h5, .footer h6 { font-weight: 950; margin-bottom: 18px; color: var(--text-0); }
-.footer a { text-decoration: none; color: var(--text-2); transition: all .2s ease; }
+.footer ul { color: var(--text-2); }
+.footer a { text-decoration: none; color: inherit; transition: all .2s ease; }
 .footer a:hover { color: var(--accent); }
 .social-icons a { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: var(--surface-secondary); color: var(--text-0); margin-right: 10px; transition: all .2s ease; border: 1px solid var(--border); }
 .social-icons a:hover { background: var(--accent); color: #000; transform: translateY(-3px); }
