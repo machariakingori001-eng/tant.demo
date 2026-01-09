@@ -64,6 +64,33 @@ body { font-family: 'Manrope', sans-serif; background: var(--bg-0); color: var(-
 .social-links a { color: var(--text-1); font-size: 1.05rem; transition: all .25s ease; display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 50%; background: var(--surface-secondary); border: 1px solid var(--border); text-decoration: none; }
 .social-links a:hover { color: var(--accent); background: var(--accent-weak); transform: translateY(-2px); }
 
+/* Form Controls */
+.form-control, .form-select {
+  background: var(--surface-secondary);
+  border: 1px solid var(--border);
+  color: var(--text-0);
+  border-radius: 12px;
+  padding: 12px 18px;
+  transition: all .2s ease;
+}
+
+.form-control:focus, .form-select:focus {
+  background: var(--surface-primary);
+  border-color: var(--accent);
+  color: var(--text-0);
+  box-shadow: 0 0 0 4px var(--accent-ring);
+  outline: none;
+}
+
+.form-select option {
+  background: var(--bg-1);
+  color: var(--text-0);
+}
+
+[data-theme="dark"] .form-select {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23ffffff' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e") !important;
+}
+
 .desktop-nav { position: fixed; top: 55px; left: 0; right: 0; background: var(--surface-primary); backdrop-filter: blur(var(--glass-blur-lg)); box-shadow: var(--shadow); z-index: 1060; height: var(--desktop-nav-height); border-bottom: 1px solid var(--border); }
 .desktop-nav-content { display: flex; align-items: center; justify-content: space-between; height: 100%; padding: 0 15px; }
 .desktop-logo { display: flex; align-items: center; text-decoration: none; color: var(--text-0); gap: 14px; }
@@ -118,6 +145,33 @@ body { font-family: 'Manrope', sans-serif; background: var(--bg-0); color: var(-
 .btn-gold:hover { transform: translateY(-3px); box-shadow: 0 18px 55px rgba(245, 179, 1, .22); color: #000; }
 .btn-ghost { border: 1px solid var(--ghost-border); color: var(--text-0); border-radius: 999px; padding: 14px 34px; font-weight: 950; text-decoration: none; display: inline-flex; align-items: center; gap: 10px; transition: all .25s ease; background: var(--surface-secondary); }
 .btn-ghost:hover { background: var(--surface-hover); transform: translateY(-3px); }
+
+/* Form Controls */
+.form-control, .form-select {
+  background: var(--surface-secondary);
+  border: 1px solid var(--border);
+  color: var(--text-0);
+  border-radius: 12px;
+  padding: 12px 18px;
+  transition: all .2s ease;
+}
+
+.form-control:focus, .form-select:focus {
+  background: var(--surface-primary);
+  border-color: var(--accent);
+  color: var(--text-0);
+  box-shadow: 0 0 0 4px var(--accent-ring);
+  outline: none;
+}
+
+.form-select option {
+  background: var(--bg-1);
+  color: var(--text-0);
+}
+
+[data-theme="dark"] .form-select {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23ffffff' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+}
 
 .hero-portfolio {
   min-height: 85vh;
