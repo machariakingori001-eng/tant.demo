@@ -136,15 +136,25 @@ body { font-family: 'Manrope', sans-serif; background: var(--bg-0); color: var(-
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  background: var(--surface-secondary);
-  border: 1px solid var(--border);
-  padding: 12px 24px;
-  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 10px 20px;
+  border-radius: 100px;
   color: var(--text-1);
-  font-weight: 800;
-  backdrop-filter: blur(var(--glass-blur-sm));
-  margin-bottom: 30px;
-  font-size: 0.9rem;
+  font-weight: 700;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  margin-bottom: 32px;
+  font-size: 0.85rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+[data-theme="light"] .hero-badge {
+  background: rgba(11, 18, 32, 0.03);
+  border: 1px solid rgba(11, 18, 32, 0.08);
+  color: var(--text-1);
 }
 
 .hero-title {
